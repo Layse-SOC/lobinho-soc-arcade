@@ -40,7 +40,6 @@ No celular, os botões aparecem na tela. Vença as 5 lutas para zerar a escada.
 ```text
 lobinho-soc-arcade/
 ├── index.html   # o jogo (HTML, CSS e JavaScript)
-├── og.png       # imagem de compartilhamento
 └── README.md
 ```
 
